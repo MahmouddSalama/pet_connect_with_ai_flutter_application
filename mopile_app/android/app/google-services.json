@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "752999175291",
+    "project_id": "pet-connect-with-ai",
+    "storage_bucket": "pet-connect-with-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752999175291:android:299df244d6dd33de683ede",
+        "android_client_info": {
+          "package_name": "com.example.mopile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKgQpsCMOTKE-6xL4JpvBUwIe4T9F-ORg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
